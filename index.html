@@ -32,7 +32,8 @@ a{color:inherit}
 section{padding:clamp(56px,8vw,96px) 0}
 html{scroll-padding-top:72px;scroll-behavior:smooth}
 html[data-lang=sv] [lang=fi],html[data-lang=fi] [lang=sv]{display:none!important}
-.bi{display:grid!important}.bi>span{grid-area:1/1}
+.bi{display:grid!important}.ig{display:inline-grid}.ig>span{grid-area:1/1}
+html[data-lang=sv] .ig>[lang=fi],html[data-lang=fi] .ig>[lang=sv]{display:inline!important;visibility:hidden}.bi>span{grid-area:1/1}
 html[data-lang=sv] .bi>[lang=fi],html[data-lang=fi] .bi>[lang=sv]{display:block!important;visibility:hidden}
 .lede{font-size:18px;color:var(--mute);max-width:62ch}
 .sample{font-size:13px;color:var(--mute);margin-top:14px}
@@ -161,15 +162,15 @@ header.open nav a{justify-items:start;padding:13px 6px;font-size:17px;border-bot
       <div>
         <h3><span lang="sv">Per år</span><span lang="fi">Vuositasolla</span></h3>
         <div class="grid">
-          <div class="fig"><b>~50</b><span lang="sv">larm</span><span lang="fi">hälytystä</span></div>
-          <div class="fig"><b>~60 %</b><span lang="sv">brådskande uppdrag (klass A och B)</span><span lang="fi">kiireellisiä tehtäviä (A- ja B-luokka)</span></div>
+          <div class="fig"><b>~50</b><span><span lang="sv">larm</span><span lang="fi">hälytystä</span></span></div>
+          <div class="fig"><b>~60 %</b><span><span lang="sv">brådskande uppdrag (klass A och B)</span><span lang="fi">kiireellisiä tehtäviä (A- ja B-luokka)</span></span></div>
         </div>
       </div>
       <div>
         <h3><span lang="sv">Enligt avtalet</span><span lang="fi">Sopimuksen mukaan</span></h3>
         <div class="grid">
-          <div class="fig"><b>8 min</b><span lang="sv">längsta tillåtna utryckningstid</span><span lang="fi">pisin sallittu lähtöaika</span></div>
-          <div class="fig"><b>1+3</b><span lang="sv">i styrka, varav två rökdykare</span><span lang="fi">vahvuus, joista kaksi savusukeltajaa</span></div>
+          <div class="fig"><b>8 min</b><span><span lang="sv">längsta tillåtna utryckningstid</span><span lang="fi">pisin sallittu lähtöaika</span></span></div>
+          <div class="fig"><b>1+3</b><span><span lang="sv">i styrka, varav två rökdykare</span><span lang="fi">vahvuus, joista kaksi savusukeltajaa</span></span></div>
         </div>
       </div>
     </div>
@@ -273,7 +274,7 @@ header.open nav a{justify-items:start;padding:13px 6px;font-size:17px;border-bot
             const it=(d&&d.items||[]).filter(x=>!x.expires||new Date(x.expires)>now);
             if(!it.length)return;
             const w=document.getElementById('warn');
-            w.innerHTML=it.map(x=>`<div class="w ${esc(x.color)}"><span class="ic" aria-hidden="true">!</span><div><h3>${pair(x.sv.headline,x.fi.headline)}</h3><p>${pair(x.sv.description,x.fi.description)} <a href="https://sv.ilmatieteenlaitos.fi/varningar" lang="sv">Meteorologiska institutet</a><a href="https://www.ilmatieteenlaitos.fi/varoitukset" lang="fi">Ilmatieteen laitos</a></p></div></div>`).join('');
+            w.innerHTML=it.map(x=>`<div class="w ${esc(x.color)}"><span class="ic" aria-hidden="true">!</span><div><h3>${pair(x.sv.headline,x.fi.headline)}</h3><p><span lang="sv">${esc(x.sv.description)} <a href="https://sv.ilmatieteenlaitos.fi/varningar">Meteorologiska institutet</a></span><span lang="fi">${esc(x.fi.description)} <a href="https://www.ilmatieteenlaitos.fi/varoitukset">Ilmatieteen laitos</a></span></p></div></div>`).join('');
             w.hidden=false;
             for(const el of w.querySelectorAll('h3,p')){const k=[...el.children];if(k.length===2&&k.every(c=>c.lang))el.classList.add('bi')}
           };
@@ -367,10 +368,10 @@ header.open nav a{justify-items:start;padding:13px 6px;font-size:17px;border-bot
     <div class="kgrid"><div class="kc"><h3><span lang="sv">Gruppledare</span><span lang="fi">Ryhmänjohtajat</span></h3><p class="big">5</p><p class="sub"><span lang="sv">2,5 gånger fler än 2020 (2)</span><span lang="fi">2,5-kertainen määrä vuoteen 2020 (2)</span></p><div class="cols7" aria-hidden="true"><div class="c"><span class="w"><i>2</i><span style="height:17px"></span></span><b>20</b></div><div class="c"><span class="w"><i>3</i><span style="height:43px"></span></span><b>21</b></div><div class="c"><span class="w"><i>3</i><span style="height:43px"></span></span><b>22</b></div><div class="c"><span class="w"><i>4</i><span style="height:70px"></span></span><b>23</b></div><div class="c"><span class="w"><i>4</i><span style="height:70px"></span></span><b>24</b></div><div class="c"><span class="w"><i>5</i><span style="height:96px"></span></span><b>25</b></div><div class="c"><span class="w"><i>5</i><span style="height:96px"></span></span><b>26</b></div></div></div><div class="kc"><h3><span lang="sv">Rökdykare</span><span lang="fi">Savusukeltajat</span></h3><p class="big">11</p><p class="sub"><span lang="sv">2020 var de 7</span><span lang="fi">Vuonna 2020 heitä oli 7</span></p><div class="cols7" aria-hidden="true"><div class="c"><span class="w"><i>7</i><span style="height:17px"></span></span><b>20</b></div><div class="c"><span class="w"><i>8</i><span style="height:36px"></span></span><b>21</b></div><div class="c"><span class="w"><i>9</i><span style="height:57px"></span></span><b>22</b></div><div class="c"><span class="w"><i>8</i><span style="height:36px"></span></span><b>23</b></div><div class="c"><span class="w"><i>9</i><span style="height:57px"></span></span><b>24</b></div><div class="c"><span class="w"><i>8</i><span style="height:36px"></span></span><b>25</b></div><div class="c"><span class="w"><i>11</i><span style="height:96px"></span></span><b>26</b></div></div></div><div class="kc"><h3><span lang="sv">Kurser per medlem i larmavdelningen</span><span lang="fi">Kursseja hälytysosaston jäsentä kohden</span></h3><p class="big">4,1</p><p class="sub"><span lang="sv">Räddningsväsendets kurser i medeltal, 2020: 2,9</span><span lang="fi">Pelastustoimen kurssit keskimäärin, 2020: 2,9</span></p><div class="cols7" aria-hidden="true"><div class="c"><span class="w"><i>2,9</i><span style="height:17px"></span></span><b>20</b></div><div class="c"><span class="w"><i>3,5</i><span style="height:57px"></span></span><b>21</b></div><div class="c"><span class="w"><i>3,7</i><span style="height:70px"></span></span><b>22</b></div><div class="c"><span class="w"><i>3,5</i><span style="height:57px"></span></span><b>23</b></div><div class="c"><span class="w"><i>3,8</i><span style="height:77px"></span></span><b>24</b></div><div class="c"><span class="w"><i>3,9</i><span style="height:83px"></span></span><b>25</b></div><div class="c"><span class="w"><i>4,1</i><span style="height:96px"></span></span><b>26</b></div></div></div></div>
     <div class="prof">
       <div class="head"><h3><span lang="sv">Larmprofil 2025</span><span lang="fi">Tehtäväprofiili 2025</span></h3>
-        <div class="chips"><span><b>50</b> <span lang="sv">uppdrag</span><span lang="fi">tehtävää</span></span><span><b>42 %</b> <span lang="sv">bränder</span><span lang="fi">tulipaloja</span></span><span><b>18 %</b> <span lang="sv">trafikolyckor</span><span lang="fi">liikenneonnettomuuksia</span></span></div>
+        <div class="chips"><span><b>50</b> <span><span lang="sv">uppdrag</span><span lang="fi">tehtävää</span></span></span><span><b>42 %</b> <span><span lang="sv">bränder</span><span lang="fi">tulipaloja</span></span></span><span><b>18 %</b> <span><span lang="sv">trafikolyckor</span><span lang="fi">liikenneonnettomuuksia</span></span></span></div>
       </div>
       <div class="pr fire"><span class="lb"><span lang="sv">Byggnadsbrand</span><span lang="fi">Rakennuspalo</span></span><span class="bar"><span style="width:100%"></span></span><span class="n">10 <small>(20 %)</small></span></div><div class="pr"><span class="lb"><span lang="sv">Trafikolycka</span><span lang="fi">Liikenneonnettomuus</span></span><span class="bar"><span style="width:90%"></span></span><span class="n">9 <small>(18 %)</small></span></div><div class="pr"><span class="lb"><span lang="sv">Skadebekämpning</span><span lang="fi">Vahingontorjuntatehtävä</span></span><span class="bar"><span style="width:90%"></span></span><span class="n">9 <small>(18 %)</small></span></div><div class="pr"><span class="lb"><span lang="sv">Kontroll av automatiskt brandlarm</span><span lang="fi">Autom. paloilmoittimen tarkastus</span></span><span class="bar"><span style="width:50%"></span></span><span class="n">5 <small>(10 %)</small></span></div><div class="pr fire"><span class="lb"><span lang="sv">Fordonsbrand</span><span lang="fi">Liikennevälinepalo</span></span><span class="bar"><span style="width:40%"></span></span><span class="n">4 <small>(8 %)</small></span></div><div class="pr fire"><span class="lb"><span lang="sv">Terrängbrand</span><span lang="fi">Maastopalo</span></span><span class="bar"><span style="width:30%"></span></span><span class="n">3 <small>(6 %)</small></span></div><div class="pr fire"><span class="lb"><span lang="sv">Fara för byggnadsbrand</span><span lang="fi">Rakennuspalovaara</span></span><span class="bar"><span style="width:30%"></span></span><span class="n">3 <small>(6 %)</small></span></div><div class="pr"><span class="lb"><span lang="sv">Assistansuppdrag</span><span lang="fi">Avunantotehtävä</span></span><span class="bar"><span style="width:20%"></span></span><span class="n">2 <small>(4 %)</small></span></div><div class="pr"><span class="lb"><span lang="sv">Annat kontroll- eller säkringsuppdrag</span><span lang="fi">Muu tarkastus-/varmistustehtävä</span></span><span class="bar"><span style="width:20%"></span></span><span class="n">2 <small>(4 %)</small></span></div><div class="pr"><span class="lb"><span lang="sv">Människoräddning</span><span lang="fi">Ihmisen pelastaminen</span></span><span class="bar"><span style="width:10%"></span></span><span class="n">1 <small>(2 %)</small></span></div><div class="pr fire"><span class="lb"><span lang="sv">Annan brand</span><span lang="fi">Muu tulipalo</span></span><span class="bar"><span style="width:10%"></span></span><span class="n">1 <small>(2 %)</small></span></div><div class="pr"><span class="lb"><span lang="sv">Handräckning</span><span lang="fi">Virka-aputehtävä</span></span><span class="bar"><span style="width:10%"></span></span><span class="n">1 <small>(2 %)</small></span></div>
-      <div class="key"><span><i style="background:var(--red)"></i><span lang="sv">Bränder och brandfara</span><span lang="fi">Tulipalot ja palovaara</span></span><span><i style="background:#8a8a8a"></i><span lang="sv">Övriga uppdrag</span><span lang="fi">Muut tehtävät</span></span></div>
+      <div class="key"><span><i style="background:var(--red)"></i><span><span lang="sv">Bränder och brandfara</span><span lang="fi">Tulipalot ja palovaara</span></span></span><span><i style="background:#8a8a8a"></i><span><span lang="sv">Övriga uppdrag</span><span lang="fi">Muut tehtävät</span></span></span></div>
     </div>
   </div>
 </section>
@@ -519,6 +520,7 @@ h4.more{font:700 15px Inter,sans-serif;margin:4px 0 0}
 .kontakt .card{background:var(--soft);border-radius:14px;padding:22px}
 .kontakt .card p{margin:0;color:var(--mute)}
 .nod{display:flex;gap:16px;align-items:center;background:var(--red);color:#fff;border-radius:14px;padding:20px 24px;margin-top:16px;flex-wrap:wrap}
+.nod .nt{display:block;flex:1 1 220px}
 .nod b{font:800 40px/1 Archivo,sans-serif}
 @media(max-width:800px){.kontakt .grid{grid-template-columns:minmax(0,1fr)}}
 </style>
@@ -531,7 +533,7 @@ h4.more{font:700 15px Inter,sans-serif;margin:4px 0 0}
 
       <div class="card"><h3><span lang="sv">Länkar</span><span lang="fi">Linkit</span></h3><p><a href="https://pelastustoimi.fi/lansi-uusimaa"><span lang="sv">Västra Nylands räddningsverk</span><span lang="fi">Länsi-Uudenmaan pelastuslaitos</span></a><br><a href="https://fsbr.fi/sv/start/">FSBR</a><br><a href="https://palokuntaan.fi">palokuntaan.fi</a></p></div>
     </div>
-    <div class="nod"><b>112</b><span lang="sv">Vid nödsituationer ring alltid nödnumret 112.</span><span lang="fi">Hätätilanteessa soita aina hätänumeroon 112.</span></div>
+    <div class="nod"><b>112</b><span class="nt"><span lang="sv">Vid nödsituationer ring alltid nödnumret 112.</span><span lang="fi">Hätätilanteessa soita aina hätänumeroon 112.</span></span></div>
   </div>
 </section>
 
@@ -539,9 +541,10 @@ h4.more{font:700 15px Inter,sans-serif;margin:4px 0 0}
 footer{background:var(--blk);color:#bbb;padding:32px 0;font-size:14px}
 footer .wrap{display:flex;gap:14px;align-items:center;flex-wrap:wrap}
 footer img{width:36px}
+footer .ft{display:block;flex:1 1 200px}
 </style>
 <footer>
-  <div class="wrap"><img src="img/logo.png" alt=""><span>Svartå FBK – Mustion VPK · <span lang="sv">grundad 1934</span><span lang="fi">perustettu 1934</span></span></div>
+  <div class="wrap"><img src="img/logo.png" alt=""><span class="ft"><span lang="sv">Svartå FBK – Mustion VPK · grundad 1934</span><span lang="fi">Svartå FBK – Mustion VPK · perustettu 1934</span></span></div>
 </footer>
 
 <script>
@@ -576,7 +579,7 @@ footer img{width:36px}
 
   for(const el of document.querySelectorAll('body *')){
     const k=[...el.children];
-    if(k.length===2&&k.every(c=>c.tagName==='SPAN'&&c.lang)&&![...el.childNodes].some(n=>n.nodeType===3&&n.textContent.trim())&&!el.closest('nav')&&/^(block|list-item)$/.test(getComputedStyle(el).display))el.classList.add('bi');
+    if(k.length===2&&k.every(c=>c.tagName==='SPAN'&&c.lang)&&![...el.childNodes].some(n=>n.nodeType===3&&n.textContent.trim())&&!el.closest('nav')){const d=getComputedStyle(el).display;if(/^(block|list-item)$/.test(d))el.classList.add('bi');else if(d==='inline')el.classList.add('ig')}
   }
   const hd=document.querySelector('header'),mb=document.getElementById('menu');
   const setMenu=o=>{hd.classList.toggle('open',o);mb.setAttribute('aria-expanded',o)};
