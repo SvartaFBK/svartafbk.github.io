@@ -198,6 +198,10 @@ header.open nav a{justify-items:start;padding:13px 6px;font-size:17px;border-bot
 .fb div{flex:1 1 260px}
 .fb p{margin:0;font-size:15px;color:var(--mute)}
 .btn.d{background:var(--ink);color:var(--bg)}
+.fbbtns{display:flex;flex-direction:column;align-items:center;gap:8px;flex:none}
+.fblink{font-size:14px;font-weight:600;color:var(--ink)}
+.fbfeed{margin-top:14px;background:var(--bg);border-radius:14px;padding:12px;display:flex;justify-content:center}
+.fbfeed iframe{border:0;width:100%;max-width:500px;height:640px;border-radius:8px}
 @media(max-width:800px){.akt .cols{grid-template-columns:minmax(0,1fr)}.phone{max-width:320px;margin:0 auto}}
 </style>
 <section class="akt" id="aktuellt">
@@ -241,6 +245,17 @@ header.open nav a{justify-items:start;padding:13px 6px;font-size:17px;border-bot
           let h=live.map(n=>`<article class="nw"><p class="kind">${pair('Meddelande','Tiedote')} · ${esc(n.date)}</p><h3>${pair(n.sv.t,n.fi.t)}</h3><p>${pair(n.sv.p,n.fi.p)}</p></article>`).join('');
           if(tip)h+=`<article class="tip"><p class="kind">${pair('Säkerhetstips','Turvallisuusvinkki')}</p><h3>${pair(tip.sv.t,tip.fi.t)}</h3><p>${pair(tip.sv.p,tip.fi.p)}</p></article>`;
           document.getElementById('news').innerHTML=h;
+          // ===== FACEBOOK-SYÖTE (ladataan vasta kävijän luvalla) =====
+          const fbLoad=()=>{
+            const f=document.getElementById('fbfeed');if(!f.hidden)return;
+            const w=Math.min(500,Math.max(280,f.clientWidth||document.getElementById('fbbox').clientWidth-24));
+            f.innerHTML=`<iframe title="Facebook" src="https://www.facebook.com/plugins/page.php?href=https%3A%2F%2Fwww.facebook.com%2FMustioVPK&tabs=timeline&width=${w}&height=640&small_header=true&adapt_container_width=true&hide_cover=false&show_facepile=false" loading="lazy" allow="encrypted-media"></iframe>`;
+            f.hidden=false;document.getElementById('fbshow').hidden=true;
+          };
+          addEventListener('DOMContentLoaded',()=>{
+            document.getElementById('fbshow').addEventListener('click',()=>{try{localStorage.setItem('fbk-fb','1')}catch(e){}fbLoad()});
+            try{if(localStorage.getItem('fbk-fb')==='1')fbLoad()}catch(e){}
+          });
           // ===== SÄÄVAROITUKSET (Ilmatieteen laitos) =====
           // varoitukset.json päivittyy GitHubissa automaattisesti. Jos voimassa ei ole varoituksia, laatikko pysyy piilossa.
           const showWarn=d=>{
@@ -261,14 +276,15 @@ header.open nav a{justify-items:start;padding:13px 6px;font-size:17px;border-bot
           else box.innerHTML=`<span lang="sv"><iframe src="${u('sv')}" title="Kalender" loading="lazy"></iframe></span><span lang="fi"><iframe src="${u('fi')}" title="Kalenteri" loading="lazy"></iframe></span>`;
         }
         </script>
-        <div class="fb">
+        <div class="fb" id="fbbox">
           <span class="ic" aria-hidden="true">f</span>
           <div>
             <h3><span lang="sv">Senaste från Facebook</span><span lang="fi">Uusimmat Facebookista</span></h3>
-            <p><span lang="sv">På den färdiga sidan visas kårens senaste Facebook-inlägg och videon här, när besökaren godkänt Facebooks kakor. Förhandsvisningen kan inte ladda Facebook.</span><span lang="fi">Valmiilla sivulla tässä näkyvät palokunnan uusimmat Facebook-julkaisut ja video, kun kävijä on hyväksynyt Facebookin evästeet. Esikatselu ei pysty lataamaan Facebookia.</span></p>
+            <p><span lang="sv">Flödet laddas först när du väljer att visa det. Då kan Facebook spara kakor i din webbläsare.</span><span lang="fi">Syöte ladataan vasta, kun valitset sen näytettäväksi. Silloin Facebook voi tallentaa evästeitä selaimeesi.</span></p>
           </div>
-          <a class="btn d" href="https://www.facebook.com/MustioVPK/"><span lang="sv">Öppna Facebook</span><span lang="fi">Avaa Facebook</span></a>
+          <div class="fbbtns"><button class="btn d" id="fbshow" type="button"><span lang="sv">Visa inläggen</span><span lang="fi">Näytä julkaisut</span></button><a class="fblink" href="https://www.facebook.com/MustioVPK/"><span lang="sv">Öppna Facebook</span><span lang="fi">Avaa Facebook</span> →</a></div>
         </div>
+        <div class="fbfeed" id="fbfeed" hidden></div>
       </div>
     </div>
   </div>
