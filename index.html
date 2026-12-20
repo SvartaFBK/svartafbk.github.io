@@ -1,0 +1,573 @@
+<!DOCTYPE html>
+<html lang="sv" data-lang="sv">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Svartå FBK – Mustion VPK</title>
+<meta name="description" content="Svartå FBK (Mustion VPK) är en avtalsbrandkår i Svartå, Raseborg. Sopimuspalokunta Mustiolla, Raaseporissa.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#121212);--ink:light-dark(#151515,#f1f1f1);--soft:light-dark(#f3f2ef,#1c1c1c);--mute:light-dark(#5a5a5a,#b5b5b5);--red:#d2161e;--yel:#ffd400;--blk:#161616;--line:light-dark(#e3e1dc,#2c2c2c)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 Inter,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:Archivo,Inter,sans-serif;line-height:1.05;margin:0 0 .5em}
+h2{font-size:clamp(30px,4.5vw,46px);font-weight:800}
+h3{font-size:21px;font-weight:700}
+img{display:block;max-width:100%}
+a{color:inherit}
+.wrap{max-width:1240px;margin:0 auto;padding:0 clamp(16px,4vw,40px)}
+section{padding:clamp(56px,8vw,96px) 0}
+html{scroll-padding-top:72px;scroll-behavior:smooth}
+html[data-lang=sv] [lang=fi],html[data-lang=fi] [lang=sv]{display:none!important}
+.bi{display:grid!important}.bi>span{grid-area:1/1}
+html[data-lang=sv] .bi>[lang=fi],html[data-lang=fi] .bi>[lang=sv]{display:block!important;visibility:hidden}
+.lede{font-size:18px;color:var(--mute);max-width:62ch}
+.sample{font-size:13px;color:var(--mute);margin-top:14px}
+.btn{display:inline-flex;align-items:center;gap:8px;min-height:48px;padding:0 22px;border-radius:999px;font:600 16px Inter,sans-serif;text-decoration:none;border:2px solid transparent;cursor:pointer}
+.btn:focus-visible,button:focus-visible,a:focus-visible{outline:3px solid var(--yel);outline-offset:3px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<style>
+header{position:sticky;top:0;z-index:20;background:var(--blk);color:#fff}
+header .wrap{display:flex;align-items:center;gap:16px;min-height:64px}
+.brand{display:flex;align-items:center;gap:10px;text-decoration:none;font:800 19px Archivo,sans-serif;flex:none}
+.brand img{width:40px;height:40px}
+nav{display:flex;gap:4px;margin-left:auto;overflow-x:auto;scrollbar-width:none}
+nav a{flex:none;padding:10px 12px;font-weight:500;font-size:15px;text-decoration:none;border-radius:8px;color:#ddd}
+nav a:hover{color:#fff;background:#ffffff14}
+nav a{display:inline-grid;justify-items:center}nav a>span{grid-area:1/1}
+html[data-lang=sv] nav a>[lang=fi],html[data-lang=fi] nav a>[lang=sv]{display:block!important;visibility:hidden}
+.lang{display:flex;border:1px solid #ffffff40;border-radius:999px;flex:none}
+.lang button{all:unset;cursor:pointer;padding:8px 12px;min-width:44px;text-align:center;font:600 14px Inter,sans-serif;border-radius:999px;color:#ccc}
+.lang button[aria-pressed=true]{background:var(--yel);color:#111}
+@media(max-width:1150px){nav a{padding:10px 7px;font-size:14px}header .wrap{gap:10px}}
+.menu{all:unset;display:none;cursor:pointer;width:44px;height:44px;place-items:center;border-radius:10px;color:#fff;flex:none}
+.menu:hover{background:#ffffff14}
+@media(max-width:1000px){
+nav{display:none}
+.menu{display:grid}
+.lang{margin-left:auto}
+header.open nav{display:flex;flex-direction:column;position:absolute;top:100%;left:0;right:0;margin:0;background:var(--blk);padding:6px clamp(16px,4vw,40px) 18px;border-top:1px solid #ffffff22;box-shadow:0 12px 24px #0006}
+header.open nav a{justify-items:start;padding:13px 6px;font-size:17px;border-bottom:1px solid #ffffff14}
+}
+@media(max-width:380px){.brand span{display:none}}
+</style>
+<header>
+  <div class="wrap">
+    <a class="brand" href="#top"><img src="img/logo.png" alt=""><span>Svartå FBK</span></a>
+    <nav id="mainnav" aria-label="Huvudmeny">
+      <a href="#aktuellt"><span lang="sv">Aktuellt</span><span lang="fi">Ajankohtaista</span></a>
+      <a href="#om"><span lang="sv">Om oss</span><span lang="fi">Meistä</span></a>
+      <a href="#kompetens"><span lang="sv">Kunnande</span><span lang="fi">Osaaminen</span></a>
+      <a href="#fordon"><span lang="sv">Fordon</span><span lang="fi">Kalusto</span></a>
+      <a href="#galleri"><span lang="sv">Bilder</span><span lang="fi">Kuvat</span></a>
+      <a href="#medlem"><span lang="sv">Bli medlem</span><span lang="fi">Liity</span></a>
+      <a href="#kontakt"><span lang="sv">Kontakt</span><span lang="fi">Yhteystiedot</span></a>
+    </nav>
+    <div class="lang" role="group" aria-label="Språk / Kieli">
+      <button id="btn-sv" aria-pressed="true">SV</button>
+      <button id="btn-fi" aria-pressed="false">FI</button>
+    </div>
+    <button class="menu" id="menu" aria-expanded="false" aria-controls="mainnav" aria-label="Meny / Valikko"><svg viewBox="0 0 24 24" width="24" height="24" aria-hidden="true"><path d="M3 6h18M3 12h18M3 18h18" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/></svg></button>
+  </div>
+</header>
+
+<style>
+.hero{position:relative;min-height:min(88vh,760px);display:flex;align-items:flex-end;color:#fff;padding:0;background:#1a2433}
+.hero>img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:70% 55%}
+.hero::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,#0b0f17e6 0%,#0b0f1799 45%,#0b0f1700 75%),linear-gradient(0deg,#0b0f17cc,#0b0f1700 50%)}
+.hero .wrap{position:relative;z-index:1;width:100%;padding-block:clamp(40px,8vw,90px)}
+.hero .logo{width:clamp(96px,14vw,150px);margin-bottom:22px;filter:drop-shadow(0 6px 18px #0008)}
+.hero h1{font-size:clamp(40px,7vw,76px);font-weight:800;max-width:14ch;margin-bottom:16px}
+.hero p{font-size:clamp(17px,2vw,20px);max-width:46ch;color:#e6e9ee;margin:0 0 28px}
+.cta{display:flex;flex-wrap:wrap;gap:12px}
+.hcred{position:absolute;right:10px;bottom:10px;z-index:1;background:#000a;color:#fff;font-size:13px;padding:3px 9px;border-radius:6px}
+.btn.y{background:var(--yel);color:#111}
+.btn.o{border-color:#ffffffa0;color:#fff}
+</style>
+<section class="hero" id="top">
+  <img id="heroimg" src="img/lu771-vinter.jpg" alt="Släckbil RLU771 vid Svartå å en vintermorgon">
+  <span class="hcred" id="herocred" hidden></span>
+  <script>
+  {
+    // Etusivun kuva vuodenajan mukaan. Kuukaudet: 0 = tammikuu ... 11 = joulukuu.
+    const S=[
+      {m:[11,0,1],src:'img/lu771-vinter.jpg',pos:'70% 55%',alt:'Släckbil RLU771 vid Svartå å en vintermorgon'},
+      {m:[2,3,4],src:'img/sommar-terrangbrand.jpg',pos:'57% 60%',dpos:'0% 65%',alt:'Släckbil RLU771 vid en terrängbrand'},
+      {m:[5,6,7],src:'img/sommar-sjo.jpg',pos:'74% 60%',dpos:'100% 60%',alt:'Släckbil RLU771 vid sjön en sommardag'},
+      {m:[8,9,10],src:'img/host-natt.jpg',pos:'50% 45%',dpos:'50% 27%',alt:'Släckbil RLU771 med blåljus på en skogsväg en höstkväll'}
+    ];
+    // Viralliset liputuspäivät (valtioneuvoston asetus 1259/2025). Niinä päivinä näytetään lippukuva.
+    // Vaalipäivät ja presidentin virkaanastujaispäivät lisätään tähän käsin muodossa 'VVVV-KK-PP'.
+    const EXTRA=['2027-04-18'];
+    const F={src:'img/liputus.jpg',pos:'52% 40%',alt:'Finlands flagga i stången framför brandstationen'};
+    const flagDay=d=>{
+      const m=d.getMonth()+1,p=d.getDate(),w=d.getDay(),h=d.getHours();
+      const iso=d.getFullYear()+'-'+String(m).padStart(2,'0')+'-'+String(p).padStart(2,'0');
+      return (m===2&&p===28)||(m===5&&p===1)||(m===6&&p===4)||(m===12&&p===6)
+        ||(m===5&&w===0&&p>=8&&p<=14)            // äitienpäivä
+        ||(m===6&&w===6&&p>=20&&p<=26)           // juhannuspäivä, Suomen lipun päivä
+        ||(m===6&&w===5&&p>=19&&p<=25&&h>=18)    // juhannusaatto klo 18 alkaen
+        ||(m===11&&w===0&&p>=8&&p<=14)           // isänpäivä
+        ||EXTRA.includes(iso);
+    };
+    const now=new Date();
+    const s=flagDay(now)?F:S.find(x=>x.m.includes(now.getMonth())),i=document.getElementById('heroimg'),c=document.getElementById('herocred');
+    if(s&&!i.src.endsWith(s.src)){i.src=s.src;i.alt=s.alt}
+    if(s){i.style.objectPosition=(s.dpos&&innerWidth>760)?s.dpos:s.pos;if(s.cred){c.textContent=s.cred;c.hidden=false}}
+  }
+  </script>
+  <div class="wrap">
+    <img class="logo" src="img/logo.png" alt="Svartå FBK logotyp">
+    <h1><span lang="sv">Din brandkår i Svartå sedan 1934</span><span lang="fi">Mustion oma palokunta vuodesta 1934</span></h1>
+    <p><span lang="sv">Svartå FBK fungerar som avtalsbrandkår inom Västra Nylands räddningsverk och rycker ut till bränder, olyckor och andra nödsituationer i vårt område – ofta som första enhet på plats.</span><span lang="fi">Mustion VPK toimii Länsi-Uudenmaan pelastuslaitoksen sopimuspalokuntana ja lähtee tulipaloihin, onnettomuuksiin ja muihin hätätilanteisiin alueellamme – usein ensimmäisenä yksikkönä paikalla.</span></p>
+    <div class="cta">
+      <a class="btn y" href="#medlem"><span lang="sv">Bli medlem</span><span lang="fi">Liity mukaan</span></a>
+      <a class="btn o" href="#aktuellt"><span lang="sv">Se vad som är aktuellt</span><span lang="fi">Katso ajankohtaiset</span></a>
+    </div>
+  </div>
+</section>
+
+<style>
+.figs{background:var(--red);color:#fff;padding:clamp(40px,6vw,64px) 0}
+.figs .groups{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:36px clamp(24px,5vw,64px)}
+.figs .grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:24px}
+.figs h3{font:600 14px Inter,sans-serif;color:#fff;margin:0 0 18px;padding-bottom:10px;border-bottom:1px solid #ffffff60}
+.fig b{display:block;font:800 clamp(40px,6vw,64px)/1 Archivo,sans-serif;margin-bottom:8px}
+.fig span{display:block;font-size:15px;line-height:1.4;color:#ffe9e9}
+.figs .note{margin:28px 0 0;font:700 clamp(19px,2.4vw,24px)/1.3 Archivo,sans-serif;max-width:40ch}
+.figs .note i{font-style:normal;background:var(--yel);color:#111;padding:0 6px}
+@media(max-width:760px){.figs .groups{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="figs" aria-label="Nyckeltal">
+  <div class="wrap">
+    <div class="groups">
+      <div>
+        <h3><span lang="sv">Per år</span><span lang="fi">Vuositasolla</span></h3>
+        <div class="grid">
+          <div class="fig"><b>~50</b><span lang="sv">larm</span><span lang="fi">hälytystä</span></div>
+          <div class="fig"><b>~60 %</b><span lang="sv">brådskande uppdrag (klass A och B)</span><span lang="fi">kiireellisiä tehtäviä (A- ja B-luokka)</span></div>
+        </div>
+      </div>
+      <div>
+        <h3><span lang="sv">Enligt avtalet</span><span lang="fi">Sopimuksen mukaan</span></h3>
+        <div class="grid">
+          <div class="fig"><b>8 min</b><span lang="sv">längsta tillåtna utryckningstid</span><span lang="fi">pisin sallittu lähtöaika</span></div>
+          <div class="fig"><b>1+3</b><span lang="sv">i styrka, varav två rökdykare</span><span lang="fi">vahvuus, joista kaksi savusukeltajaa</span></div>
+        </div>
+      </div>
+    </div>
+    <p class="note"><span lang="sv">I vårt område är vi ofta <i>först på plats</i> när någon ringer 112.</span><span lang="fi">Alueellamme olemme usein <i>ensimmäisenä paikalla</i>, kun joku soittaa 112.</span></p>
+  </div>
+</section>
+
+<style>
+.akt{background:var(--soft)}
+.akt .cols{display:grid;grid-template-columns:minmax(0,340px) minmax(0,1fr);gap:clamp(28px,5vw,56px);align-items:start}
+.phone{background:#000;border-radius:22px;padding:8px;box-shadow:0 18px 40px #0003}
+.phone video{display:block;width:100%;aspect-ratio:9/16;border-radius:15px;background:#000;object-fit:cover}
+.cap{font-size:14px;color:var(--mute);margin-top:10px}
+.warn{display:grid;gap:10px;margin:0 0 14px}
+.warn .w{display:flex;gap:14px;align-items:flex-start;background:var(--bg);border-radius:12px;padding:14px 18px;border-left:6px solid #f2c400}
+.warn .w.orange{border-left-color:#f28c00}.warn .w.red{border-left-color:#d2161e}
+.warn .ic{flex:none;width:30px;height:30px;border-radius:50%;display:grid;place-items:center;font:800 18px Archivo,sans-serif;background:#f2c400;color:#111}
+.warn .w.orange .ic{background:#f28c00}.warn .w.red .ic{background:#d2161e;color:#fff}
+.warn h3{font-size:17px;margin:0 0 3px}
+.warn p{margin:0;font-size:14px;color:var(--mute)}
+.warn a{color:var(--ink);font-weight:600}
+.v112{font-size:17px;font-weight:600;color:var(--ink);margin:18px 0 30px}
+.news{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,320px),1fr));gap:14px}
+.news article{background:var(--bg);border-radius:14px;padding:20px 22px;border-left:4px solid var(--red)}
+.news .tip{border-left-color:var(--yel)}
+.news .kind{font-size:13px;font-weight:600;color:var(--red);margin:0}
+.news .tip .kind{color:light-dark(#8a6d00,var(--yel))}
+.news h3{margin:4px 0 6px}
+.news p{margin:0;color:var(--mute);font-size:15px}
+.cal{margin-top:0;background:var(--bg);border-radius:14px;padding:20px 22px}
+.cal h3{margin:0 0 12px}
+.calbox iframe{display:block;width:100%;height:360px;border:0;border-radius:10px;background:#fff}
+.calph{border:2px dashed var(--line);border-radius:10px;padding:28px 20px;color:var(--mute);font-size:15px;text-align:center}
+.callink{display:inline-block;margin-top:12px;font-weight:600;color:var(--ink)}
+.fb{margin-top:22px;border:2px dashed var(--line);border-radius:14px;padding:22px;display:flex;gap:18px;align-items:center;flex-wrap:wrap}
+.fb .ic{width:48px;height:48px;border-radius:12px;background:#1877f2;color:#fff;display:grid;place-items:center;font:800 28px Archivo,sans-serif;flex:none}
+.fb div{flex:1 1 260px}
+.fb p{margin:0;font-size:15px;color:var(--mute)}
+.btn.d{background:var(--ink);color:var(--bg)}
+@media(max-width:800px){.akt .cols{grid-template-columns:minmax(0,1fr)}.phone{max-width:320px;margin:0 auto}}
+</style>
+<section class="akt" id="aktuellt">
+  <div class="wrap">
+    <h2><span lang="sv">Aktuellt</span><span lang="fi">Ajankohtaista</span></h2>
+    <div class="warn" id="warn" hidden></div>
+    <div class="news" id="news"></div>
+    <p class="v112"><span lang="sv">Myndigheternas faromeddelanden får du snabbast i appen 112 Suomi.</span><span lang="fi">Viranomaisten vaaratiedotteet saat nopeimmin 112 Suomi -sovelluksesta.</span></p>
+    <div class="cols">
+      <div>
+        <div class="phone"><video src="video.mp4" poster="img/video-poster.jpg" autoplay muted loop playsinline controls preload="metadata"></video></div>
+        <p class="cap"><span lang="sv">Våra rökdykare gör det årliga Uleåborgstestet – en bana med tunga moment i full rökdykarutrustning som mäter kondition och arbetsförmåga.</span><span lang="fi">Savusukeltajamme suorittavat vuotuisen Oulun testin – raskaan radan täysissä savusukellusvarusteissa, joka mittaa kuntoa ja työkykyä.</span></p>
+      </div>
+      <div>
+        <div class="cal">
+          <h3><span lang="sv">Kommande händelser</span><span lang="fi">Tulevat tapahtumat</span></h3>
+          <div class="calbox" id="calbox"></div>
+          <a class="callink" href="https://calendar.google.com/calendar/embed?src=i2iqr1pnjvm26nao10egmljcnk%40group.calendar.google.com&amp;ctz=Europe%2FHelsinki"><span lang="sv">Öppna kalendern i Google</span><span lang="fi">Avaa kalenteri Googlessa</span> →</a>
+        </div>
+        <script>
+        {
+          // ===== TIEDOTTEET / MEDDELANDEN =====
+          // Lisää uusi tiedote listaan. Se näkyy päivästä 'from' päivään 'to' asti ja katoaa sitten itsestään.
+          // {from:'2027-03-01', to:'2027-03-31', date:'1.3.2027',
+          //  sv:{t:'Rubrik', p:'Text'}, fi:{t:'Otsikko', p:'Teksti'}},
+          const NEWS=[
+          ];
+          // ===== TURVALLISUUSVINKIT KUUKAUSITTAIN (0 = tammikuu) =====
+          const TIPS=[
+            {m:[11],sv:{t:'Tänd ljus – men aldrig utan uppsikt',p:'Släck levande ljus när du lämnar rummet och ställ dem på ett stabilt, obrännbart underlag. Testa samtidigt brandvarnaren – den 1 december är brandvarnardagen.'},fi:{t:'Kynttilät palamaan – mutta ei koskaan valvomatta',p:'Sammuta kynttilät, kun poistut huoneesta, ja aseta ne tukevalle, palamattomalle alustalle. Testaa samalla palovaroitin – 1.12. on palovaroitinpäivä.'}},
+            {m:[0,1],sv:{t:'Elda säkert i kylan',p:'Överhetta inte eldstaden och bär ut askan i ett metallkärl med lock – glöden kan hålla sig varm i flera dygn. Gå ut på isen bara när du vet att den bär, och ha isdubbar med.'},fi:{t:'Lämmitä turvallisesti pakkasilla',p:'Älä ylilämmitä tulisijaa ja vie tuhka ulos kannellisessa metalliastiassa – hiillos voi pysyä kuumana päiviä. Mene jäälle vain, kun tiedät sen kantavan, ja ota naskalit mukaan.'}},
+            {m:[2,3,4],sv:{t:'Kontrollera varningarna innan du eldar',p:'Under skogs- eller gräsbrandsvarning är det förbjudet att göra upp öppen eld. Bränn inte skräp eller gräs – en liten eld i torrt vårgräs sprider sig snabbt.'},fi:{t:'Tarkista varoitukset ennen tulentekoa',p:'Metsä- tai ruohikkopalovaroituksen aikana avotulen teko on kielletty. Älä polta roskia tai heinää – pienikin tuli leviää kuivassa kevätheinikossa nopeasti.'}},
+            {m:[5,6,7],sv:{t:'En trygg sommar',p:'Ställ grillen en bit från väggar och takfötter och låt den svalna innan du lämnar den. Använd flytväst i båten – och kom ihåg att skogsbrandsvarningar gäller också på sommaren.'},fi:{t:'Turvallinen kesä',p:'Sijoita grilli riittävän kauas seinistä ja räystäistä ja anna sen jäähtyä ennen kuin jätät sen. Käytä veneessä pelastusliiviä – ja muista, että metsäpalovaroitukset koskevat myös kesää.'}},
+            {m:[8,9,10],sv:{t:'Inför eldningssäsongen',p:'Låt sota eldstäder och skorstenar regelbundet och testa brandvarnaren en gång i månaden. Använd reflex när det mörknar.'},fi:{t:'Ennen lämmityskautta',p:'Nuohoa tulisijat ja hormit säännöllisesti ja testaa palovaroitin kerran kuukaudessa. Käytä heijastinta pimeän tullen.'}}
+          ];
+          const esc=x=>String(x).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+          const pair=(sv,fi)=>`<span lang="sv">${esc(sv)}</span><span lang="fi">${esc(fi)}</span>`;
+          const now=new Date(),d=now.getFullYear()+'-'+String(now.getMonth()+1).padStart(2,'0')+'-'+String(now.getDate()).padStart(2,'0');
+          const live=NEWS.filter(n=>n.from<=d&&d<=n.to).slice(0,2);
+          const tip=TIPS.find(t=>t.m.includes(now.getMonth()));
+          let h=live.map(n=>`<article class="nw"><p class="kind">${pair('Meddelande','Tiedote')} · ${esc(n.date)}</p><h3>${pair(n.sv.t,n.fi.t)}</h3><p>${pair(n.sv.p,n.fi.p)}</p></article>`).join('');
+          if(tip)h+=`<article class="tip"><p class="kind">${pair('Säkerhetstips','Turvallisuusvinkki')}</p><h3>${pair(tip.sv.t,tip.fi.t)}</h3><p>${pair(tip.sv.p,tip.fi.p)}</p></article>`;
+          document.getElementById('news').innerHTML=h;
+          // ===== SÄÄVAROITUKSET (Ilmatieteen laitos) =====
+          // varoitukset.json päivittyy GitHubissa automaattisesti. Jos voimassa ei ole varoituksia, laatikko pysyy piilossa.
+          const showWarn=d=>{
+            const it=(d&&d.items||[]).filter(x=>!x.expires||new Date(x.expires)>now);
+            if(!it.length)return;
+            const w=document.getElementById('warn');
+            w.innerHTML=it.map(x=>`<div class="w ${esc(x.color)}"><span class="ic" aria-hidden="true">!</span><div><h3>${pair(x.sv.headline,x.fi.headline)}</h3><p>${pair(x.sv.description,x.fi.description)} <a href="https://sv.ilmatieteenlaitos.fi/varningar" lang="sv">Meteorologiska institutet</a><a href="https://www.ilmatieteenlaitos.fi/varoitukset" lang="fi">Ilmatieteen laitos</a></p></div></div>`).join('');
+            w.hidden=false;
+            for(const el of w.querySelectorAll('h3,p')){const k=[...el.children];if(k.length===2&&k.every(c=>c.lang))el.classList.add('bi')}
+          };
+          if(location.hash==='#varoitusdemo')showWarn({items:[{color:'yellow',fi:{headline:'Keltainen maastopalovaroitus: Uusimaa (ESIMERKKI)',description:'Maastopalojen vaara on suuri.',web:'x'},sv:{headline:'Gul varning för terrängbrand: Nyland (EXEMPEL)',description:'Risken för terrängbränder är stor.',web:'x'}}]});
+          else fetch('varoitukset.json',{cache:'no-store'}).then(r=>r.ok?r.json():null).then(showWarn).catch(()=>{});
+          const id='i2iqr1pnjvm26nao10egmljcnk%40group.calendar.google.com';
+          const u=l=>`https://calendar.google.com/calendar/embed?src=${id}&ctz=Europe%2FHelsinki&mode=AGENDA&showTitle=0&showPrint=0&showTabs=0&showCalendars=0&showTz=0&showNav=0&showDate=0&hl=${l}`;
+          const box=document.getElementById('calbox');
+          if(/(^|\.)claude|usercontent|^$|localhost/.test(location.hostname))
+            box.innerHTML=`<div class="calph">${pair('Här visas kårens Google-kalender på den färdiga sidan. Förhandsvisningen kan inte ladda Google.','Tässä näkyy palokunnan Google-kalenteri valmiilla sivulla. Esikatselu ei pysty lataamaan Googlea.')}</div>`;
+          else box.innerHTML=`<span lang="sv"><iframe src="${u('sv')}" title="Kalender" loading="lazy"></iframe></span><span lang="fi"><iframe src="${u('fi')}" title="Kalenteri" loading="lazy"></iframe></span>`;
+        }
+        </script>
+        <div class="fb">
+          <span class="ic" aria-hidden="true">f</span>
+          <div>
+            <h3><span lang="sv">Senaste från Facebook</span><span lang="fi">Uusimmat Facebookista</span></h3>
+            <p><span lang="sv">På den färdiga sidan visas kårens senaste Facebook-inlägg och videon här, när besökaren godkänt Facebooks kakor. Förhandsvisningen kan inte ladda Facebook.</span><span lang="fi">Valmiilla sivulla tässä näkyvät palokunnan uusimmat Facebook-julkaisut ja video, kun kävijä on hyväksynyt Facebookin evästeet. Esikatselu ei pysty lataamaan Facebookia.</span></p>
+          </div>
+          <a class="btn d" href="https://www.facebook.com/MustioVPK/"><span lang="sv">Öppna Facebook</span><span lang="fi">Avaa Facebook</span></a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<style>
+.om .cols{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);gap:clamp(28px,5vw,64px);align-items:center}
+.om .photo{border-radius:14px;overflow:hidden;aspect-ratio:4/5}
+.om .photo img{width:100%;height:100%;object-fit:cover}
+.avd{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin-top:40px}
+.avd div{background:var(--soft);border-radius:14px;padding:22px}
+.avd p{margin:0;color:var(--mute);font-size:15px}
+@media(max-width:800px){.om .cols,.avd{grid-template-columns:minmax(0,1fr)}.om .photo{aspect-ratio:4/3}}
+</style>
+<section class="om" id="om">
+  <div class="wrap">
+    <div class="cols">
+      <div>
+        <h2><span lang="sv">En förening med avtal och ansvar</span><span lang="fi">Yhdistys, jolla on sopimus ja vastuu</span></h2>
+        <p class="lede"><span lang="sv">Föreningen Svartå Frivilliga Brandkår r.f. grundades 1934 för att skydda industrin vid Svartå bruk. Genom åren har fordon, utrustning och station förändrats, men grundtanken är densamma: att finnas till hjälp i nödens stund. Genom avtalet med räddningsverket sköter vi i dag släck- och räddningsuppdrag i vårt område. Avtalet ställer krav på oss: utbildning, regelbundna övningar, säkerhetskommunikation och ungdomsverksamhet hör till vardagen. Medlemmarna gör allt detta vid sidan av jobb, studier och familj.</span><span lang="fi">Yhdistys Svartå Frivilliga Brandkår r.f. perustettiin vuonna 1934 suojaamaan Mustion ruukin teollisuutta. Vuosien saatossa kalusto, varusteet ja asema ovat muuttuneet, mutta ajatus on pysynyt samana: olla avuksi hädän hetkellä. Pelastuslaitoksen kanssa tehdyn sopimuksen mukaisesti hoidamme nykyään sammutus- ja pelastustehtäviä alueellamme. Sopimus asettaa meille vaatimuksia: koulutus, säännölliset harjoitukset, turvallisuusviestintä ja nuorisotoiminta kuuluvat arkeen. Jäsenemme tekevät tätä kaikkea työn, opiskelun ja perheen ohella.</span></p>
+      </div>
+      <div class="photo"><img src="img/rokdykare-trio.jpg" alt="Tre rökdykare i full utrustning" loading="lazy" style="object-position:50% 25%"></div>
+    </div>
+    <div class="avd">
+      <div><h3><span lang="sv">Larmavdelningen</span><span lang="fi">Hälytysosasto</span></h3><p><span lang="sv">De utbildade medlemmarna som rycker ut på larm dygnet runt, enligt avtalet med räddningsverket.</span><span lang="fi">Koulutetut jäsenet, jotka lähtevät hälytyksiin ympäri vuorokauden pelastuslaitoksen kanssa tehdyn sopimuksen mukaisesti.</span></p></div>
+      <div><h3><span lang="sv">Ungdomsavdelningen</span><span lang="fi">Nuoriso-osasto</span></h3><p><span lang="sv">För unga som vill lära sig brandkårsarbete och säkerhet. En bra väg in i larmavdelningen senare.</span><span lang="fi">Nuorille, jotka haluavat oppia palokuntatyötä ja turvallisuutta. Hyvä reitti myöhemmin hälytysosastoon.</span></p></div>
+      <div><h3><span lang="sv">Veteranavdelningen Old Boys</span><span lang="fi">Veteraaniosasto Old Boys</span></h3><p><span lang="sv">För dig som inte längre är med på larm men vill fortsätta i kåren och gemenskapen.</span><span lang="fi">Sinulle, joka et enää lähde hälytyksiin mutta haluat jatkaa palokunnassa ja porukassa.</span></p></div>
+    </div>
+  </div>
+</section>
+
+<style>
+.komp{background:var(--blk);color:#fff}
+.komp .lede{color:#c9c9c9}
+.kgrid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin-top:36px}
+.kc{background:#1f1f1f;border-radius:14px;padding:22px 22px 18px;display:flex;flex-direction:column}
+.kc h3{font-size:17px;margin:0 0 10px;color:#ddd}
+.kc .big{font:800 56px/1 Archivo,sans-serif;color:var(--yel);margin:0}
+.kc .sub{font-size:14px;color:#aaa;margin:8px 0 18px}
+.cols7{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:6px;margin-top:auto;align-items:end}
+.cols7 .c{display:flex;flex-direction:column;justify-content:flex-end;align-items:center;height:100%}
+.cols7 .w{display:flex;flex-direction:column;justify-content:flex-end;align-items:center;width:100%;height:118px}
+.cols7 .w span{display:block;flex-shrink:0;width:100%;background:#4a4a4a;border-radius:4px 4px 0 0}
+.cols7 .c:last-child .w span{background:var(--yel)}
+.cols7 i{font-style:normal;font-size:12px;color:#bbb;margin-bottom:4px}
+.cols7 b{font-weight:500;font-size:12px;color:#999;margin-top:6px}
+.prof{margin-top:56px}
+.prof .head{display:flex;flex-wrap:wrap;gap:10px 28px;align-items:baseline;margin-bottom:20px}
+.prof .head h3{font-size:clamp(24px,3vw,32px);margin:0}
+.chips{display:flex;flex-wrap:wrap;gap:10px}
+.chips span{background:#1f1f1f;border-radius:999px;padding:6px 14px;font-size:14px;color:#ddd}
+.chips b{color:var(--yel)}
+.pr{display:grid;grid-template-columns:minmax(0,15em) minmax(0,1fr) 5.5em;gap:14px;align-items:center;padding:7px 0;border-bottom:1px solid #2a2a2a;font-size:15px}
+.pr .lb{color:#ddd}
+.pr .bar{height:14px;background:#262626;border-radius:4px;overflow:hidden}
+.pr .bar span{display:block;height:100%;background:#8a8a8a;border-radius:4px}
+.pr.fire .bar span{background:var(--red)}
+.pr .n{text-align:right;font-weight:700}
+.pr .n small{font-weight:400;color:#999}
+.key{display:flex;gap:20px;flex-wrap:wrap;margin-top:14px;font-size:13px;color:#aaa}
+.key i{display:inline-block;width:12px;height:12px;border-radius:3px;margin-right:6px;vertical-align:-1px}
+@media(max-width:860px){.kgrid{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:560px){.pr{grid-template-columns:minmax(0,1fr) 4.8em;gap:4px 10px}.pr .lb{grid-column:1/-1}.pr .bar{grid-column:1}}
+</style>
+<section class="komp" id="kompetens">
+  <div class="wrap">
+    <h2><span lang="sv">Kunnandet växer år för år</span><span lang="fi">Osaaminen kasvaa vuosi vuodelta</span></h2>
+    <p class="lede"><span lang="sv">Kunnandet i larmavdelningen uppstår inte av sig självt. Vi har i många år satsat långsiktigt på att utbilda våra medlemmar – varje kurs, övning och test stärker beredskapen att hjälpa dem som bor i vårt område. Det syns: medlemmarna går allt fler kurser inom räddningsväsendet, och antalet gruppledare och rökdykare har ökat.</span><span lang="fi">Hälytysosaston osaaminen ei synny itsestään. Olemme vuosia panostaneet pitkäjänteisesti jäsentemme koulutukseen – jokainen kurssi, harjoitus ja testi vahvistaa valmiutta auttaa alueemme asukkaita. Se näkyy: jäsenet käyvät yhä enemmän pelastustoimen kursseja, ja ryhmänjohtajien ja savusukeltajien määrä on kasvanut.</span></p>
+    <div class="kgrid"><div class="kc"><h3><span lang="sv">Gruppledare</span><span lang="fi">Ryhmänjohtajat</span></h3><p class="big">5</p><p class="sub"><span lang="sv">2,5 gånger fler än 2020 (2)</span><span lang="fi">2,5-kertainen määrä vuoteen 2020 (2)</span></p><div class="cols7" aria-hidden="true"><div class="c"><span class="w"><i>2</i><span style="height:17px"></span></span><b>20</b></div><div class="c"><span class="w"><i>3</i><span style="height:43px"></span></span><b>21</b></div><div class="c"><span class="w"><i>3</i><span style="height:43px"></span></span><b>22</b></div><div class="c"><span class="w"><i>4</i><span style="height:70px"></span></span><b>23</b></div><div class="c"><span class="w"><i>4</i><span style="height:70px"></span></span><b>24</b></div><div class="c"><span class="w"><i>5</i><span style="height:96px"></span></span><b>25</b></div><div class="c"><span class="w"><i>5</i><span style="height:96px"></span></span><b>26</b></div></div></div><div class="kc"><h3><span lang="sv">Rökdykare</span><span lang="fi">Savusukeltajat</span></h3><p class="big">11</p><p class="sub"><span lang="sv">2020 var de 7</span><span lang="fi">Vuonna 2020 heitä oli 7</span></p><div class="cols7" aria-hidden="true"><div class="c"><span class="w"><i>7</i><span style="height:17px"></span></span><b>20</b></div><div class="c"><span class="w"><i>8</i><span style="height:36px"></span></span><b>21</b></div><div class="c"><span class="w"><i>9</i><span style="height:57px"></span></span><b>22</b></div><div class="c"><span class="w"><i>8</i><span style="height:36px"></span></span><b>23</b></div><div class="c"><span class="w"><i>9</i><span style="height:57px"></span></span><b>24</b></div><div class="c"><span class="w"><i>8</i><span style="height:36px"></span></span><b>25</b></div><div class="c"><span class="w"><i>11</i><span style="height:96px"></span></span><b>26</b></div></div></div><div class="kc"><h3><span lang="sv">Kurser per medlem i larmavdelningen</span><span lang="fi">Kursseja hälytysosaston jäsentä kohden</span></h3><p class="big">4,1</p><p class="sub"><span lang="sv">Räddningsväsendets kurser i medeltal, 2020: 2,9</span><span lang="fi">Pelastustoimen kurssit keskimäärin, 2020: 2,9</span></p><div class="cols7" aria-hidden="true"><div class="c"><span class="w"><i>2,9</i><span style="height:17px"></span></span><b>20</b></div><div class="c"><span class="w"><i>3,5</i><span style="height:57px"></span></span><b>21</b></div><div class="c"><span class="w"><i>3,7</i><span style="height:70px"></span></span><b>22</b></div><div class="c"><span class="w"><i>3,5</i><span style="height:57px"></span></span><b>23</b></div><div class="c"><span class="w"><i>3,8</i><span style="height:77px"></span></span><b>24</b></div><div class="c"><span class="w"><i>3,9</i><span style="height:83px"></span></span><b>25</b></div><div class="c"><span class="w"><i>4,1</i><span style="height:96px"></span></span><b>26</b></div></div></div></div>
+    <div class="prof">
+      <div class="head"><h3><span lang="sv">Larmprofil 2025</span><span lang="fi">Tehtäväprofiili 2025</span></h3>
+        <div class="chips"><span><b>50</b> <span lang="sv">uppdrag</span><span lang="fi">tehtävää</span></span><span><b>42 %</b> <span lang="sv">bränder</span><span lang="fi">tulipaloja</span></span><span><b>18 %</b> <span lang="sv">trafikolyckor</span><span lang="fi">liikenneonnettomuuksia</span></span></div>
+      </div>
+      <div class="pr fire"><span class="lb"><span lang="sv">Byggnadsbrand</span><span lang="fi">Rakennuspalo</span></span><span class="bar"><span style="width:100%"></span></span><span class="n">10 <small>(20 %)</small></span></div><div class="pr"><span class="lb"><span lang="sv">Trafikolycka</span><span lang="fi">Liikenneonnettomuus</span></span><span class="bar"><span style="width:90%"></span></span><span class="n">9 <small>(18 %)</small></span></div><div class="pr"><span class="lb"><span lang="sv">Skadebekämpning</span><span lang="fi">Vahingontorjuntatehtävä</span></span><span class="bar"><span style="width:90%"></span></span><span class="n">9 <small>(18 %)</small></span></div><div class="pr"><span class="lb"><span lang="sv">Kontroll av automatiskt brandlarm</span><span lang="fi">Autom. paloilmoittimen tarkastus</span></span><span class="bar"><span style="width:50%"></span></span><span class="n">5 <small>(10 %)</small></span></div><div class="pr fire"><span class="lb"><span lang="sv">Fordonsbrand</span><span lang="fi">Liikennevälinepalo</span></span><span class="bar"><span style="width:40%"></span></span><span class="n">4 <small>(8 %)</small></span></div><div class="pr fire"><span class="lb"><span lang="sv">Terrängbrand</span><span lang="fi">Maastopalo</span></span><span class="bar"><span style="width:30%"></span></span><span class="n">3 <small>(6 %)</small></span></div><div class="pr fire"><span class="lb"><span lang="sv">Fara för byggnadsbrand</span><span lang="fi">Rakennuspalovaara</span></span><span class="bar"><span style="width:30%"></span></span><span class="n">3 <small>(6 %)</small></span></div><div class="pr"><span class="lb"><span lang="sv">Assistansuppdrag</span><span lang="fi">Avunantotehtävä</span></span><span class="bar"><span style="width:20%"></span></span><span class="n">2 <small>(4 %)</small></span></div><div class="pr"><span class="lb"><span lang="sv">Annat kontroll- eller säkringsuppdrag</span><span lang="fi">Muu tarkastus-/varmistustehtävä</span></span><span class="bar"><span style="width:20%"></span></span><span class="n">2 <small>(4 %)</small></span></div><div class="pr"><span class="lb"><span lang="sv">Människoräddning</span><span lang="fi">Ihmisen pelastaminen</span></span><span class="bar"><span style="width:10%"></span></span><span class="n">1 <small>(2 %)</small></span></div><div class="pr fire"><span class="lb"><span lang="sv">Annan brand</span><span lang="fi">Muu tulipalo</span></span><span class="bar"><span style="width:10%"></span></span><span class="n">1 <small>(2 %)</small></span></div><div class="pr"><span class="lb"><span lang="sv">Handräckning</span><span lang="fi">Virka-aputehtävä</span></span><span class="bar"><span style="width:10%"></span></span><span class="n">1 <small>(2 %)</small></span></div>
+      <div class="key"><span><i style="background:var(--red)"></i><span lang="sv">Bränder och brandfara</span><span lang="fi">Tulipalot ja palovaara</span></span><span><i style="background:#8a8a8a"></i><span lang="sv">Övriga uppdrag</span><span lang="fi">Muut tehtävät</span></span></div>
+    </div>
+  </div>
+</section>
+
+
+<style>
+.fordon .grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px;margin-top:32px}
+.car{background:var(--soft);border-radius:14px;overflow:hidden;display:flex;flex-direction:column}
+.car:first-child,.car.wide{grid-column:1/-1;display:grid;grid-template-columns:minmax(0,1.4fr) minmax(0,1fr)}
+.car figure{margin:0;position:relative}
+.car img{width:100%;aspect-ratio:3/2;object-fit:cover}
+.car:first-child img,.car.wide img{height:100%}
+.car figcaption{position:absolute;right:8px;bottom:8px;background:#000a;color:#fff;font-size:13px;padding:3px 9px;border-radius:6px}
+.car .txt{padding:22px 24px 26px}
+.car:first-child .txt,.car.wide .txt{padding:clamp(24px,4vw,44px);align-self:center}
+.car:first-child h3{font-size:clamp(26px,3.4vw,36px)}
+.car p{margin:0;color:var(--mute);font-size:15px}
+.tag{display:inline-block;background:var(--yel);color:#111;font:800 15px Archivo,sans-serif;padding:4px 10px;border-radius:6px;margin-bottom:12px}
+.own{margin-top:12px!important;font-size:13px!important;font-weight:600;color:var(--ink)!important}
+.car.trailer{grid-column:1/-1;display:flex;flex-direction:row;align-items:center;gap:8px 24px;flex-wrap:wrap;padding:8px 8px 8px clamp(16px,3vw,32px)}
+.car.trailer svg{width:130px;flex:none}
+.car.trailer .txt{flex:1 1 280px}
+.tag.old{background:var(--ink);color:var(--bg)}
+@media(max-width:800px){.fordon .grid,.car:first-child,.car.wide{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="fordon" id="fordon">
+  <div class="wrap">
+    <h2><span lang="sv">Våra fordon</span><span lang="fi">Kalustomme</span></h2>
+    <div class="grid">
+      <article class="car">
+        <figure><img src="img/rahn-lu771.jpg" alt="Släck- och räddningsfordon RLU771, Scania P340"><figcaption><span lang="sv">Foto</span><span lang="fi">Kuva</span>: Christopher Rahn</figcaption></figure>
+        <div class="txt"><span class="tag">RLU771</span><h3><span lang="sv">Släck- och räddningsfordon</span><span lang="fi">Sammutus- ja pelastusauto</span></h3><p><span lang="sv">Scania med besättningshytt. Vår huvudenhet på larm, med släckvatten, rökdykarutrustning, räddningsverktyg och en räddningsflotte för ytlivräddningsuppdrag.</span><span lang="fi">Scania miehistöohjaamolla. Pääyksikkömme hälytyksissä: sammutusvettä, savusukellusvarusteet, pelastustyökalut sekä pintapelastuslautta pintapelastustehtäviin.</span></p><p class="own"><span lang="sv">Scania P340 · Årsmodell 2009 · Ägare: Västra Nylands räddningsverk</span><span lang="fi">Scania P340 · Vuosimalli 2009 · Omistaja: Länsi-Uudenmaan pelastuslaitos</span></p></div>
+      </article>
+      <article class="car">
+        <figure><img src="img/rahn-lu777.jpg" alt="Manskapsbil RLU777, Volkswagen Multivan 4Motion" loading="lazy"><figcaption><span lang="sv">Foto</span><span lang="fi">Kuva</span>: Christopher Rahn</figcaption></figure>
+        <div class="txt"><span class="tag">RLU777</span><h3><span lang="sv">Manskapsbil</span><span lang="fi">Miehistöauto</span></h3><p><span lang="sv">Volkswagen Multivan 4Motion för manskap och utrustning.</span><span lang="fi">Volkswagen Multivan 4Motion miehistön ja varusteiden kuljetukseen.</span></p><p class="own"><span lang="sv">Årsmodell 2022 · Leasingbil via Västra Nylands räddningsverk</span><span lang="fi">Vuosimalli 2022 · Leasingauto Länsi-Uudenmaan pelastuslaitoksen kautta</span></p></div>
+      </article>
+      <article class="car">
+        <figure><img src="img/rahn-vw-t5.jpg" alt="Äldre Volkswagen Multivan 4Motion" loading="lazy"><figcaption><span lang="sv">Foto</span><span lang="fi">Kuva</span>: Christopher Rahn</figcaption></figure>
+        <div class="txt"><span class="tag" aria-hidden="true" style="visibility:hidden">–</span><h3>VW Multivan 4Motion</h3><p><span lang="sv">Den äldre Volkswagen-bussen i kårens färger.</span><span lang="fi">Vanhempi Volkswagen palokunnan väreissä.</span></p><p class="own"><span lang="sv">Årsmodell 2006 · Ägare: Svartå FBK</span><span lang="fi">Vuosimalli 2006 · Omistaja: Svartå FBK</span></p></div>
+      </article>
+      <article class="car">
+        <figure><img src="img/rahn-k47.jpg" alt="K47, Volkswagen Caravelle" loading="lazy"><figcaption><span lang="sv">Foto</span><span lang="fi">Kuva</span>: Christopher Rahn</figcaption></figure>
+        <div class="txt"><span class="tag old">K47</span><h3>VW Caravelle</h3><p><span lang="sv">En klassisk Volkswagen-buss med blåljus från kårens tidigare år.</span><span lang="fi">Klassikko-Volkswagen sinivaloineen palokunnan aiemmilta vuosilta.</span></p><p class="own"><span lang="sv">Årsmodell 1989 · Ägare: Svartå FBK</span><span lang="fi">Vuosimalli 1989 · Omistaja: Svartå FBK</span></p></div>
+      </article>
+      <article class="car wide">
+        <figure><img src="img/rlu7793.jpg" alt="Släpkärra för terrängbränder RLU7793" loading="lazy"></figure>
+        <div class="txt"><span class="tag">RLU7793</span><h3><span lang="sv">Släpkärra för terrängbränder</span><span lang="fi">Maastopalokärry</span></h3><p><span lang="sv">Släpkärra med utrustning för skogs- och terrängbränder. Den kan dras dit en stor bil inte når.</span><span lang="fi">Peräkärry metsä- ja maastopalojen kalustolle. Sen saa vietyä paikkoihin, joihin iso auto ei pääse.</span></p><p class="own"><span lang="sv">Årsmodell 2021 · Ägare: Västra Nylands räddningsverk</span><span lang="fi">Vuosimalli 2021 · Omistaja: Länsi-Uudenmaan pelastuslaitos</span></p></div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<style>
+.gal{background:var(--blk);color:#fff}
+.gal .head{display:flex;justify-content:space-between;align-items:end;gap:16px;flex-wrap:wrap}
+.arrows{display:flex;gap:8px}
+.arrows button{all:unset;cursor:pointer;width:48px;height:48px;border-radius:50%;border:1px solid #ffffff50;display:grid;place-items:center;font-size:20px}
+.arrows button:hover{background:#ffffff18}
+.strip{display:flex;gap:14px;overflow-x:auto;scroll-snap-type:x mandatory;padding:24px 0 6px;scrollbar-width:thin}
+.strip figure{flex:none;margin:0;scroll-snap-align:start;height:clamp(300px,52vw,460px)}
+.strip img{height:100%;width:auto;max-width:85vw;border-radius:12px;object-fit:cover}
+</style>
+<section class="gal" id="galleri">
+  <div class="wrap">
+    <div class="head">
+      <h2><span lang="sv">Bilder</span><span lang="fi">Kuvia</span></h2>
+      <div class="arrows"><button id="prev" aria-label="Föregående">←</button><button id="next" aria-label="Nästa">→</button></div>
+    </div>
+    <div class="strip" id="strip"></div>
+  </div>
+</section>
+
+<style>
+.medlem{background:var(--yel);color:#111}
+.medlem .cols{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(28px,5vw,56px);align-items:center}
+.medlem ul{padding:0;margin:20px 0 28px;list-style:none;display:grid;gap:10px}
+.medlem ul li{padding-left:28px;position:relative;font-weight:500}
+.medlem ul li::before{content:"";position:absolute;left:0;top:.45em;width:14px;height:14px;border-radius:3px;background:var(--red)}
+.medlem img{border-radius:14px;width:100%;aspect-ratio:3/4;object-fit:cover;object-position:50% 30%}
+.btn.k{background:#111;color:#fff}
+.mh{font-size:21px;margin:26px 0 12px}
+.gets{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+.gets div{background:#111;color:#fff;border-radius:10px;padding:14px 16px}
+.gets h4{font:700 16px/1.25 Archivo,sans-serif;color:var(--yel);margin:0 0 6px}
+.gets p{margin:0;font-size:14px;line-height:1.45;color:#ddd}
+@media(max-width:420px){.gets{grid-template-columns:minmax(0,1fr)}}
+.free{display:block;width:fit-content;background:#111;color:var(--yel);font-weight:700;padding:8px 14px;border-radius:8px;margin:0}
+.steps{list-style:none;padding:0;margin:14px 0 22px;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+.steps li{background:#ffffffb0;border-radius:10px;padding:12px 14px;font-weight:700;font-size:15px;line-height:1.3}
+.steps b{display:block;font:800 22px Archivo,sans-serif;color:var(--red);margin-bottom:4px}
+.steps li:nth-child(3):last-child{grid-column:1/-1}
+h4.more{font:700 15px Inter,sans-serif;margin:4px 0 0}
+.steps.more li:last-child{grid-column:1/-1}
+.steps .st{display:block}
+.steps small{display:block;font-weight:400;font-size:13px;margin-top:6px;color:#3a3a3a}
+@media(max-width:420px){.steps{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:800px){.medlem .cols{grid-template-columns:minmax(0,1fr)}.medlem img{aspect-ratio:4/3}}
+</style>
+<section class="medlem" id="medlem">
+  <div class="wrap">
+    <div class="cols">
+      <div>
+        <h2><span lang="sv">Är det här något för dig?</span><span lang="fi">Olisiko tämä sinua varten?</span></h2>
+        <p style="font-size:18px;max-width:54ch"><span lang="sv">Vi vill gärna ha fler med i larmavdelningen. Men det är ingen hobby man hoppar in i en kväll – det kräver engagemang, tid och att man klarar utbildningen och kraven.</span><span lang="fi">Haluamme mielellämme lisää väkeä hälytysosastoon. Se ei kuitenkaan ole harrastus, johon hypätään yhdeksi illaksi – se vaatii sitoutumista, aikaa ja sitä, että koulutus ja vaatimukset täyttyvät.</span></p>
+        <h3 class="mh"><span lang="sv">Vad får du?</span><span lang="fi">Mitä saat?</span></h3>
+        <div class="gets"><div><h4><span lang="sv">Du gör skillnad</span><span lang="fi">Teet jotain merkityksellistä</span></h4><p><span lang="sv">Du hjälper dina egna grannar när de behöver det som mest.</span><span lang="fi">Autat omia naapureitasi silloin, kun he tarvitsevat apua eniten.</span></p></div><div><h4><span lang="sv">Färdigheter för livet</span><span lang="fi">Taitoja koko elämään</span></h4><p><span lang="sv">Hjärt-lungräddning, första hjälp och att agera lugnt under press – nyttigt också utanför brandkåren.</span><span lang="fi">Elvytys, ensiapu ja rauhallinen toiminta paineen alla – hyödyllistä myös palokunnan ulkopuolella.</span></p></div><div><h4><span lang="sv">Ett skäl att hålla sig i form</span><span lang="fi">Syy pitää itsensä kunnossa</span></h4><p><span lang="sv">Medlemmarna får använda brandkårens gym.</span><span lang="fi">Jäsenet saavat käyttää palokunnan kuntosalia.</span></p></div><div><h4><span lang="sv">Ett gäng att höra till</span><span lang="fi">Porukka, johon kuulut</span></h4><p><span lang="sv">God sammanhållning, rekreationsdagar och fester.</span><span lang="fi">Hyvä yhteishenki, virkistyspäivät ja juhlat.</span></p></div></div>
+        <h3 class="mh"><span lang="sv">Vad krävs?</span><span lang="fi">Mitä vaaditaan?</span></h3>
+        <ul>
+          <li><span lang="sv">Du vill på riktigt hjälpa andra här där du bor</span><span lang="fi">Haluat oikeasti auttaa muita omalla asuinalueellasi</span></li>
+          <li><span lang="sv">Du bor i Svartå med omnejd och kan rycka ut snabbt när larmet går</span><span lang="fi">Asut Mustiolla tai sen lähellä ja pääset lähtemään nopeasti hälytyksen tullessa</span></li>
+          <li><span lang="sv">Du kan delta i övningar och utbildning regelbundet – larmavdelningen kräver minst 15 övningar per år</span><span lang="fi">Pystyt osallistumaan harjoituksiin ja koulutuksiin säännöllisesti – hälytysosastossa vaaditaan vähintään 15 harjoitusta vuodessa</span></li>
+          <li><span lang="sv">Du klarar en läkarundersökning och har god kondition</span><span lang="fi">Läpäiset lääkärintarkastuksen ja kuntosi on hyvä</span></li>
+        </ul>
+        <p class="free"><span lang="sv">Utbildningen är helt avgiftsfri för medlemmarna.</span><span lang="fi">Koulutus on jäsenille täysin maksutonta.</span></p>
+        <h3 style="margin-top:26px"><span lang="sv">Vägen till larmavdelningen</span><span lang="fi">Polku hälytysosastoon</span></h3>
+        <ol class="steps">
+          <li><b>1</b><span class="st"><span lang="sv">Grundkurs i räddningsverksamhet</span><span lang="fi">Pelastustoiminnan peruskurssi</span></span><small><span lang="sv">Från 16 år. Kräver introduktion i den egna brandkåren och läkarundersökning. Därefter kan du som praktikant öva med larmavdelningen.</span><span lang="fi">16 vuotta täyttäneille. Vaatii perehdytyksen omassa palokunnassa ja lääkärintarkastuksen. Sen jälkeen voit harjoitella hälytysosaston mukana harjoittelijana.</span></small></li>
+          <li><b>2</b><span class="st"><span lang="sv">Första hjälp</span><span lang="fi">Ensiapu</span></span><small><span lang="sv">Från 16 år.</span><span lang="fi">16 vuotta täyttäneille.</span></small></li>
+          <li><b>3</b><span class="st"><span lang="sv">Aktiv i larmavdelningen</span><span lang="fi">Hälytysosaston aktiivijäsen</span></span><small><span lang="sv">Från 18 år, efter praktikperiod, konditionstester och läkargranskning. Kårchefen godkänner, och i början rycker du ut med erfarnare kollegor.</span><span lang="fi">18 vuotta täyttäneille, kun harjoittelujakso, kuntotestit ja lääkärintarkastus on suoritettu. Palokunnan päällikkö hyväksyy, ja aluksi lähdet tehtäviin kokeneempien kanssa.</span></small></li>
+        </ol>
+        <h4 class="more"><span lang="sv">Fortsättningskurser</span><span lang="fi">Jatkokurssit</span></h4>
+        <ol class="steps more">
+          <li><b>+</b><span class="st"><span lang="sv">Släckningsteknik</span><span lang="fi">Sammutustekniikka</span></span><small><span lang="sv">Från 18 år, efter grundkursen.</span><span lang="fi">18 vuotta täyttäneille, peruskurssin jälkeen.</span></small></li>
+          <li><b>+</b><span class="st"><span lang="sv">Vägtrafikräddning</span><span lang="fi">Tieliikennepelastaminen</span></span><small><span lang="sv">Från 18 år, kräver grundkurs och första hjälp.</span><span lang="fi">18 vuotta täyttäneille, vaatii peruskurssin ja ensiavun.</span></small></li>
+          <li><b>+</b><span class="st"><span lang="sv">Rökdykning</span><span lang="fi">Savusukellus</span></span><small><span lang="sv">Från 18 år, efter släckningsteknik. Kräver godkända konditionstester och läkarintyg.</span><span lang="fi">18 vuotta täyttäneille, sammutustekniikan jälkeen. Vaatii hyväksytyt kuntotestit ja lääkärinlausunnon.</span></small></li>
+        </ol>
+        <p style="max-width:54ch"><span lang="sv">Känner du igen dig? Ta kontakt, så berättar vi mer och du får komma och se hur en övningskväll går till. Är du yngre finns ungdomsavdelningen.</span><span lang="fi">Tunnistitko itsesi? Ota yhteyttä, niin kerromme lisää ja pääset katsomaan, millainen harjoitusilta on. Nuoremmille on nuoriso-osasto.</span></p>
+        <a class="btn k" href="#kontakt"><span lang="sv">Ta kontakt</span><span lang="fi">Ota yhteyttä</span></a>
+      </div>
+      <img src="img/medlem-rep.jpg" alt="Brandman i sele på ett övningstorn visar tummen upp" loading="lazy" style="object-position:50% 35%">
+    </div>
+  </div>
+</section>
+
+<style>
+.kontakt .people{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px;margin-top:28px}
+.kontakt .p{background:var(--soft);border-radius:14px;padding:20px 22px;border-top:4px solid var(--yel)}
+.kontakt .p .role{display:block;font-size:14px;color:var(--mute);margin-bottom:6px}
+.kontakt .p b{display:block;font:700 19px Archivo,sans-serif;margin-bottom:6px}
+.kontakt .p a{font-weight:600;color:var(--ink);text-decoration:none;white-space:nowrap}
+.kontakt .p a:hover{color:var(--red)}
+@media(max-width:900px){.kontakt .people{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:460px){.kontakt .people{grid-template-columns:minmax(0,1fr)}}
+.kontakt .grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;margin-top:16px}
+.kontakt .card{background:var(--soft);border-radius:14px;padding:22px}
+.kontakt .card p{margin:0;color:var(--mute)}
+.nod{display:flex;gap:16px;align-items:center;background:var(--red);color:#fff;border-radius:14px;padding:20px 24px;margin-top:16px;flex-wrap:wrap}
+.nod b{font:800 40px/1 Archivo,sans-serif}
+@media(max-width:800px){.kontakt .grid{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="kontakt" id="kontakt">
+  <div class="wrap">
+    <h2><span lang="sv">Kontakt</span><span lang="fi">Yhteystiedot</span></h2>
+    <div class="people"><div class="p"><span class="role"><span lang="sv">Kårchef</span><span lang="fi">Palokunnan päällikkö</span></span><b>Christoffer Nyman</b><a href="tel:+358456776358">+358 45 677 6358</a></div><div class="p"><span class="role"><span lang="sv">Vice kårchef</span><span lang="fi">Palokunnan varapäällikkö</span></span><b>Tommy Valtonen</b><a href="tel:+358407026480">+358 40 702 6480</a></div><div class="p"><span class="role"><span lang="sv">Ungdomsavdelningen</span><span lang="fi">Nuoriso-osasto</span></span><b>Daniela Nyman</b><a href="tel:+358503724118">+358 50 372 4118</a></div><div class="p"><span class="role"><span lang="sv">Old Boys</span><span lang="fi">Old Boys</span></span><b>Leif Udd</b><a href="tel:+358443084215">+358 44 308 4215</a></div></div>
+    <div class="grid">
+      <div class="card"><h3><span lang="sv">Brandstationen</span><span lang="fi">Paloasema</span></h3><p><span lang="sv">Björkkullavägen 1<br>10360 Svartå</span><span lang="fi">Koivukummuntie 1<br>10360 Mustio</span></p></div>
+
+      <div class="card"><h3><span lang="sv">Länkar</span><span lang="fi">Linkit</span></h3><p><a href="https://pelastustoimi.fi/lansi-uusimaa"><span lang="sv">Västra Nylands räddningsverk</span><span lang="fi">Länsi-Uudenmaan pelastuslaitos</span></a><br><a href="https://fsbr.fi/sv/start/">FSBR</a><br><a href="https://palokuntaan.fi">palokuntaan.fi</a></p></div>
+    </div>
+    <div class="nod"><b>112</b><span lang="sv">Vid nödsituationer ring alltid nödnumret 112.</span><span lang="fi">Hätätilanteessa soita aina hätänumeroon 112.</span></div>
+  </div>
+</section>
+
+<style>
+footer{background:var(--blk);color:#bbb;padding:32px 0;font-size:14px}
+footer .wrap{display:flex;gap:14px;align-items:center;flex-wrap:wrap}
+footer img{width:36px}
+</style>
+<footer>
+  <div class="wrap"><img src="img/logo.png" alt=""><span>Svartå FBK – Mustion VPK · <span lang="sv">grundad 1934</span><span lang="fi">perustettu 1934</span></span></div>
+</footer>
+
+<script>
+{
+  const pics=[
+    ['galleri/01.jpg','Kårmedlem i hytten på en släckbil'],
+    ['galleri/02.jpg','Rökdykare i tät rök'],
+    ['galleri/03.jpg','Vattenräddningsövning vid bryggan'],
+    ['galleri/04.jpg','Ytlivräddare på väg mot sjön'],
+    ['galleri/05.jpg','Släckning av terrängbrand vid vägkanten'],
+    ['galleri/06.jpg','Rökdykare förbereder andningsskydd'],
+    ['galleri/07.jpg','Rökdykare i ett rökfyllt rum'],
+    ['galleri/08.jpg','Rökdykare vid en dörr under övning'],
+    ['galleri/09.jpg','Byggnadsbrand en vinterdag'],
+    ['galleri/10.jpg','Övning på taket med säkerhetslinor'],
+    ['galleri/11.jpg','Glas uppdukade för fest'],
+    ['galleri/12.jpg','Festsalen dukad'],
+    ['galleri/13.jpg','Släckning av husbrand en natt'],
+    ['galleri/14.jpg','Pumpövning vid sjön'],
+    ['galleri/15.jpg','Larm en snöig vinternatt'],
+    ['galleri/16.jpg','Släckbilen i snöig skog'],
+    ['galleri/17.jpg','Larm vid en industribyggnad en kväll'],
+    ['galleri/18.jpg','Två medlemmar i räddningsdräkter']
+  ];
+  const strip=document.getElementById('strip');
+  strip.innerHTML=pics.map(([f,a])=>`<figure><img src="img/${f}" alt="${a}" loading="lazy"></figure>`).join('');
+  const step=d=>strip.scrollBy({left:d*strip.clientWidth*0.8,behavior:'smooth'});
+  document.getElementById('prev').onclick=()=>step(-1);
+  document.getElementById('next').onclick=()=>step(1);
+  strip.addEventListener('keydown',e=>{if(e.key==='ArrowLeft')step(-1);if(e.key==='ArrowRight')step(1)});
+  strip.tabIndex=0;
+
+  for(const el of document.querySelectorAll('body *')){
+    const k=[...el.children];
+    if(k.length===2&&k.every(c=>c.tagName==='SPAN'&&c.lang)&&![...el.childNodes].some(n=>n.nodeType===3&&n.textContent.trim())&&!el.closest('nav')&&/^(block|list-item)$/.test(getComputedStyle(el).display))el.classList.add('bi');
+  }
+  const hd=document.querySelector('header'),mb=document.getElementById('menu');
+  const setMenu=o=>{hd.classList.toggle('open',o);mb.setAttribute('aria-expanded',o)};
+  mb.addEventListener('click',()=>setMenu(!hd.classList.contains('open')));
+  document.querySelectorAll('#mainnav a').forEach(a=>a.addEventListener('click',()=>setMenu(false)));
+  addEventListener('keydown',e=>{if(e.key==='Escape')setMenu(false)});
+  const root=document.documentElement;
+  const setLang=l=>{
+    root.dataset.lang=l;root.lang=l;
+    document.getElementById('btn-sv').setAttribute('aria-pressed',l==='sv');
+    document.getElementById('btn-fi').setAttribute('aria-pressed',l==='fi');
+    try{localStorage.setItem('fbk-lang',l)}catch(e){}
+  };
+  document.getElementById('btn-sv').onclick=()=>setLang('sv');
+  document.getElementById('btn-fi').onclick=()=>setLang('fi');
+  let saved=null;try{saved=localStorage.getItem('fbk-lang')}catch(e){}
+  if(saved==='fi'||saved==='sv')setLang(saved);
+}
+</script>
+</body>
+</html>
