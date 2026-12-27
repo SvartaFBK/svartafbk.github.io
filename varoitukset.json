@@ -1,18 +1,18 @@
 {
- "updated": "2026-12-27T21:36+00:00",
+ "updated": "2026-12-27T22:13+00:00",
  "items": [
   {
    "color": "yellow",
-   "onset": "2026-12-27T20:09:03+02:00",
-   "expires": "2026-12-28T00:00:00+02:00",
+   "onset": "2026-12-28T00:07:24+02:00",
+   "expires": "2026-12-28T05:00:00+02:00",
    "fi": {
-    "headline": "Keltainen tuulivaroitus maa-alueille: Paikoin maan eteläosa, su 20.09 - ma 0.00",
-    "description": "Tuulivaroitus maa-alueille: Lounaistuuli on voimakasta aluksi, tuulen nopeus puuskissa 20 m/s.",
+    "headline": "Keltainen tuulivaroitus maa-alueille: Paikoin maan etelä- ja keskiosa, ma 0.07 - 5.00",
+    "description": "Tuulivaroitus maa-alueille: Etelän ja lounaan välinen tuuli on voimakasta aluksi, tuulen nopeus puuskissa 20 m/s.",
     "web": "https://www.ilmatieteenlaitos.fi/varoitukset"
    },
    "sv": {
-    "headline": "Gul vindvarning för landområden: Lokalt i landets södra del, sö 20.09 - må 0.00",
-    "description": "Vindvarning för landområden: Den sydvästliga vinden är kraftigt till en början, i vindbyarna 20 m/s.",
+    "headline": "Gul vindvarning för landområden: Lokalt i landets södra och mellersta delar, må 0.07 - 5.00",
+    "description": "Vindvarning för landområden: Den sydlig till sydvästliga vinden är kraftigt till en början, i vindbyarna 20 m/s.",
     "web": "https://sv.ilmatieteenlaitos.fi/varningar"
    }
   }
