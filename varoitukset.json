@@ -1,4 +1,20 @@
 {
- "updated": "2026-12-27T05:45+00:00",
- "items": []
+ "updated": "2026-12-27T06:55+00:00",
+ "items": [
+  {
+   "color": "yellow",
+   "onset": "2026-12-27T08:17:00+02:00",
+   "expires": "2026-12-28T00:00:00+02:00",
+   "fi": {
+    "headline": "Keltainen tuulivaroitus maa-alueille: Varsinais-Suomi ja Uusimaa, su 8.17 - ma 0.00",
+    "description": "Tuulivaroitus maa-alueille: Lounaistuuli on voimakasta aluksi, tuulen nopeus puuskissa 20 m/s.",
+    "web": "https://www.ilmatieteenlaitos.fi/varoitukset"
+   },
+   "sv": {
+    "headline": "Gul vindvarning för landområden: Egentliga Finland och Nyland, sö 8.17 - må 0.00",
+    "description": "Vindvarning för landområden: Den sydvästliga vinden är kraftigt till en början, i vindbyarna 20 m/s.",
+    "web": "https://sv.ilmatieteenlaitos.fi/varningar"
+   }
+  }
+ ]
 }
