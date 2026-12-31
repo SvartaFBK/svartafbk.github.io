@@ -1,18 +1,18 @@
 {
- "updated": "2026-12-31T21:40+00:00",
+ "updated": "2026-12-31T22:40+00:00",
  "items": [
   {
    "color": "yellow",
    "onset": "2027-01-03T00:00:00+02:00",
-   "expires": "2027-01-03T14:00:00+02:00",
+   "expires": "2027-01-03T20:00:00+02:00",
    "fi": {
-    "headline": "Keltainen liikennesää: Maan itä- ja paikoin länsiosa, su 0.00 - 14.00",
-    "description": "Liikennesää: Huonon ajokelin todennäköisyys on 20 % lauantain ja sunnuntain välisestä yöstä sunnuntaipäivään lumi- tai räntäsateen vuoksi.",
+    "headline": "Keltainen liikennesää: Paikoin koko maa, su 0.00 - 20.00",
+    "description": "Liikennesää: Huonon ajokelin todennäköisyys on 20 % lauantain ja sunnuntain välisestä yöstä sunnuntai-iltaan lumi- tai räntäsateen vuoksi.",
     "web": "https://www.ilmatieteenlaitos.fi/varoitukset"
    },
    "sv": {
-    "headline": "Gul trafikvädret: Landets östra och lokalt i västra delar, sö 0.00 - 14.00",
-    "description": "Trafikvädret: Från och med natten mellan lördag och söndag fram till söndag är sannolikheten 20 % för dåligt väglag p.g.a. Snöfall eller snöblandat regn.",
+    "headline": "Gul trafikvädret: Lokalt i hela landet, sö 0.00 - 20.00",
+    "description": "Trafikvädret: Från och med natten mellan lördag och söndag fram till söndag kväll är sannolikheten 20 % för dåligt väglag p.g.a. Snöfall eller snöblandat regn.",
     "web": "https://sv.ilmatieteenlaitos.fi/varningar"
    }
   }
