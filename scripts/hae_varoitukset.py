@@ -8,7 +8,30 @@ import xml.etree.ElementTree as ET
 FEED = "https://alerts.fmi.fi/cap/feed/atom_fi-FI.xml"
 REGION_CODES = {"FI-18"}          # Uusimaa (ISO 3166-2)
 MUNICIPALITIES = {"710"}           # Raasepori / Raseborg (kuntanumero)
-NAMES = ("uusimaa", "nyland", "raasepori", "raseborg")
+NAMES = ("uusimaa", "nyland", "raasepori", "raseborg", "länsi-uusimaa", "västra nyland",
+         "karjaanjoki", "mustionjoki", "svartån", "lohjanjärvi")
+# Svartån toiminta-alue (lat, lon): tulvavaroitukset rajataan usein vesistöalueen
+# monikulmiona ilman maakunta- tai kuntakoodia.
+BBOX = (59.95, 23.45, 60.30, 24.15)
+POINTS = [(60.131, 23.803), (60.072, 23.665), (60.093, 23.538), (60.250, 24.060)]
+
+def in_poly(lat, lon, pts):
+    inside = False
+    for (a1, o1), (a2, o2) in zip(pts, pts[1:] + pts[:1]):
+        if (o1 > lon) != (o2 > lon) and lat < (a2 - a1) * (lon - o1) / (o2 - o1) + a1:
+            inside = not inside
+    return inside
+
+def polygon_hits(area):
+    for poly in children(area, "polygon"):
+        try:
+            pts = [tuple(map(float, xy.split(","))) for xy in (poly.text or "").split()]
+        except ValueError:
+            continue
+        if len(pts) < 3: continue
+        if any(BBOX[0] <= a <= BBOX[2] and BBOX[1] <= o <= BBOX[3] for a, o in pts): return True
+        if any(in_poly(a, o, pts) for a, o in POINTS): return True
+    return False
 
 def strip(tag): return tag.split('}', 1)[-1]
 def child(el, name): return next((c for c in el if strip(c.tag) == name), None)
@@ -26,6 +49,7 @@ def concerns_us(info):
         if any(n.startswith("ISO 3166") and v in REGION_CODES for n, v in codes): return True
         if any(n == "FI-kuntanumero" and v in MUNICIPALITIES for n, v in codes): return True
         if any(x in desc for x in NAMES): return True
+        if polygon_hits(area): return True
     return False
 
 def parse(xml_bytes, now):
