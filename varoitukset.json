@@ -1,17 +1,17 @@
 {
- "updated": "2027-01-02T08:46+00:00",
+ "updated": "2027-01-02T09:40+00:00",
  "items": [
   {
    "color": "yellow",
    "onset": "2027-01-03T00:00:00+02:00",
    "expires": "2027-01-03T20:00:00+02:00",
    "fi": {
-    "headline": "Keltainen liikennesää: Paikoin koko maa, su 0.00 - 20.00",
+    "headline": "Keltainen liikennesää: Maan itä- ja paikoin länsiosa, su 0.00 - 20.00",
     "description": "Liikennesää: Ajokeli muuttuu huonoksi keskiyöstä alkaen lumi- tai räntäsateen vuoksi.",
     "web": "https://www.ilmatieteenlaitos.fi/varoitukset"
    },
    "sv": {
-    "headline": "Gul trafikvädret: Lokalt i hela landet, sö 0.00 - 20.00",
+    "headline": "Gul trafikvädret: Landets östra och lokalt i västra delar, sö 0.00 - 20.00",
     "description": "Trafikvädret: Väglaget blir dåligt från och med midnatten p.g.a. Snöfall eller snöblandat regn.",
     "web": "https://sv.ilmatieteenlaitos.fi/varningar"
    }
